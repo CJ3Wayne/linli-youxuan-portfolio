@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="邻里优选会员经营分析作品集：Power BI 看板、会员召回、营销活动评估与飞书日报推送。">
-  <title>邻里优选｜会员经营分析作品集</title>
+  <meta name="description" content="经营数据分析与自动化运营工作流：多源数据整合、指标治理、看板分析、异常预警、自动化日报与飞书消息分发，支持业务场景迁移复用。">
+  <title>经营数据分析与自动化运营工作流｜作品集</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2307111f'/%3E%3Cpath d='M17 33.5 31 18l16 15.5V49H17Z' fill='none' stroke='%2322d3ee' stroke-width='4'/%3E%3Cpath d='M24 49V36h14v13' fill='none' stroke='%23a78bfa' stroke-width='4'/%3E%3C/svg%3E">
   <style>
     :root {
@@ -80,6 +80,7 @@
     .section-heading p { max-width: 480px; margin: 0; color: var(--muted); }
     .section-heading p.single-line { max-width: none; white-space: nowrap; }
     .capabilities { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+    .project-principles { grid-template-columns: repeat(3, 1fr); }
     .capability { min-height: 220px; padding: 23px; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(160deg, rgba(16, 36, 58, .88), rgba(13, 27, 45, .75)); transition: transform .2s ease, border-color .2s ease; }
     .capability:hover { transform: translateY(-4px); border-color: var(--line-strong); }
     .capability-number { color: var(--cyan); font-size: 13px; font-weight: 850; letter-spacing: .12em; }
@@ -180,11 +181,11 @@
 <body>
   <header class="topbar">
     <div class="shell nav">
-      <a class="brand" href="#top" aria-label="回到页面顶部"><span class="brand-mark" aria-hidden="true"></span><span>邻里优选 · 会员经营分析</span></a>
+      <a class="brand" href="#top" aria-label="回到页面顶部"><span class="brand-mark" aria-hidden="true"></span><span>经营分析与自动化运营</span></a>
       <nav class="nav-links" aria-label="页面导航">
-        <a href="#capabilities">业务功能</a>
+        <a href="#capabilities">工作流功能</a>
         <a href="#showcase">看板展示</a>
-        <a href="#delivery">项目说明</a>
+        <a href="#project-intro">项目介绍</a>
         <a href="#transfer">可迁移性</a>
       </nav>
     </div>
@@ -194,61 +195,61 @@
     <div class="shell">
       <section class="hero">
         <div>
-          <div class="eyebrow">Business Analytics Portfolio</div>
-          <h1>把经营数据变成可以行动的会员运营闭环</h1>
-          <p class="hero-copy"><strong>邻里优选</strong>是一套面向社区零售场景的会员经营分析作品集：从经营总览，到识别沉默会员、分配召回动作，再到评估营销活动，最后通过日报和飞书推送把结论交到业务手里。</p>
+          <div class="eyebrow">Business Analytics Workflow</div>
+          <h1>经营数据分析与<br>自动化运营工作流</h1>
+          <p class="hero-copy"><strong>串联数据准备、分析判断与运营交付。</strong>整合多源数据、统一指标口径，通过看板识别趋势、分群和异常，将问题线索转为优先级与行动清单，再自动完成数据刷新、质量校验、日报生成及消息分发。替换数据源、指标、规则与模板，可适配电商、零售等业务场景。</p>
           <div class="hero-actions">
-            <a class="btn primary" href="#capabilities">查看业务功能 <span aria-hidden="true">↓</span></a>
+            <a class="btn primary" href="#capabilities">查看工作流功能 <span aria-hidden="true">↓</span></a>
             <a class="btn" href="#showcase">浏览看板截图 <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="hero-card">
-          <img src="images/powerbi/01-经营总览.png" alt="邻里优选经营总览 Power BI 页面截图">
-          <div class="hero-card-caption"><span><strong>经营总览</strong> · 从指标看到经营结构</span><span class="status">功能展示版</span></div>
+          <img src="images/powerbi/01-经营总览.png" alt="经营总览看板模板：核心指标、趋势与业务结构">
+          <div class="hero-card-caption"><span><strong>经营总览</strong> · 指标监控与结构分析</span><span class="status">功能展示版</span></div>
         </div>
       </section>
 
       <div class="stats" aria-label="项目概览">
-        <div class="stat"><span class="stat-value">4页</span><span class="stat-label">Power BI业务看板</span></div>
-        <div class="stat"><span class="stat-value">2类</span><span class="stat-label">飞书日报状态展示</span></div>
-        <div class="stat"><span class="stat-value">A/B</span><span class="stat-label">营销活动对照评估</span></div>
-        <div class="stat"><span class="stat-value">闭环</span><span class="stat-label">洞察 → 动作 → 复盘</span></div>
+        <div class="stat"><span class="stat-value">4页</span><span class="stat-label">分析与行动看板模板</span></div>
+        <div class="stat"><span class="stat-value">2类</span><span class="stat-label">日报与预警消息模板</span></div>
+        <div class="stat"><span class="stat-value">A/B</span><span class="stat-label">活动与分组对比</span></div>
+        <div class="stat"><span class="stat-value">闭环</span><span class="stat-label">分析 → 行动 → 反馈</span></div>
       </div>
 
       <section id="capabilities">
         <div class="section-heading">
-          <h2>最值得看的四项业务能力</h2>
-          <p class="single-line">页面不强调工具堆叠而是展示每项功能如何支持一个具体的经营决策</p>
+          <h2>四项工作流功能</h2>
+          <p class="single-line">连接指标监控、异常识别、策略评估与日常交付</p>
         </div>
         <div class="capabilities">
-          <article class="capability"><div class="capability-number">01 / 经营判断</div><h3>经营总览</h3><p>集中查看GMV、实付、交易、活跃会员、复购率，以及城市和品类结构，快速判断经营盘面。</p><span class="capability-tag">先回答“现在怎么样”</span></article>
-          <article class="capability"><div class="capability-number">02 / 人群识别</div><h3>会员分层与流失预警</h3><p>按会员价值、活跃与风险识别沉默会员，给出高风险优先级和可执行的召回动作。</p><span class="capability-tag">再回答“该找谁”</span></article>
-          <article class="capability"><div class="capability-number">03 / 效果判断</div><h3>营销活动评估</h3><p>用实验组/对照组比较核销率、实付差、券让利和预算执行，帮助业务判断活动是否值得继续。</p><span class="capability-tag">判断“做了有没有用”</span></article>
-          <article class="capability"><div class="capability-number">04 / 触达执行</div><h3>日报与飞书推送</h3><p>把核心指标、异常提醒和行动建议整理成日报卡片，直接推送到业务沟通场景。</p><span class="capability-tag">最后回答“下一步做什么”</span></article>
+          <article class="capability"><div class="capability-number">01 / 经营判断</div><h3>指标监控与结构分析</h3><p>集中查看核心指标、时间趋势与业务结构，支持按区域、渠道和品类筛选，定位需要继续分析的变化。</p><span class="capability-tag">查看整体状态与变化</span></article>
+          <article class="capability"><div class="capability-number">02 / 人群识别</div><h3>分群与异常识别</h3><p>按价值、活跃度和风险特征区分业务对象，结合异常规则明确问题线索、跟进优先级与行动清单。</p><span class="capability-tag">识别重点对象与问题</span></article>
+          <article class="capability"><div class="capability-number">03 / 效果判断</div><h3>活动与策略对比</h3><p>对照活动分组、执行前后及目标表现，结合转化、收入、成本与预算指标，为活动复盘和策略调整提供依据。</p><span class="capability-tag">支持评估与复盘</span></article>
+          <article class="capability"><div class="capability-number">04 / 触达执行</div><h3>自动化报告与消息分发</h3><p>串联数据刷新、质量校验、日报生成与预警，按规则发送飞书消息，减少重复整理并保持交付口径一致。</p><span class="capability-tag">按流程完成分析交付</span></article>
         </div>
       </section>
 
       <section aria-labelledby="journey-title">
-        <div class="section-heading"><h2 id="journey-title">一条完整的业务链路</h2><p class="single-line">从发现问题到执行动作每个页面都对应业务流程中的一个关键节点</p></div>
+        <div class="section-heading"><h2 id="journey-title">从数据整合到运营交付</h2><p class="single-line">以固定流程串联刷新、校验、分析与分发</p></div>
         <div class="journey">
-          <div class="journey-step"><span>STEP 01</span><strong>看清盘面</strong><p>经营总览确认收入、交易与会员状态。</p></div>
-          <div class="journey-step"><span>STEP 02</span><strong>定位人群</strong><p>分层和风险模型筛出需要召回的会员。</p></div>
-          <div class="journey-step"><span>STEP 03</span><strong>评估策略</strong><p>活动页对比实验和对照，拆开收入与成本。</p></div>
-          <div class="journey-step"><span>STEP 04</span><strong>推动执行</strong><p>日报、预警和行动建议交给运营团队。</p></div>
+          <div class="journey-step"><span>STEP 01</span><strong>整合数据</strong><p>接入业务数据，清洗字段并统一粒度。</p></div>
+          <div class="journey-step"><span>STEP 02</span><strong>校验与建模</strong><p>执行质量校验，分层建模并统一指标口径。</p></div>
+          <div class="journey-step"><span>STEP 03</span><strong>分析与拆解</strong><p>观察趋势、分群和活动差异，形成跟进清单。</p></div>
+          <div class="journey-step"><span>STEP 04</span><strong>报告与分发</strong><p>自动生成日报和预警，将业务任务发送至飞书。</p></div>
         </div>
       </section>
 
       <section id="showcase">
-        <div class="section-heading"><h2>功能展示墙</h2><p>点击左侧模块查看对应页面。图片用于展示功能和信息层级，不作为数据对齐验收证据。</p></div>
+        <div class="section-heading"><h2>看板与行动清单模板</h2><p>切换查看四类看板，浏览指标布局、分群对比、活动评估与行动清单。</p></div>
         <div class="showcase">
           <div class="showcase-copy">
             <h3 id="view-title">经营总览</h3>
-            <p id="view-desc">把经营规模、城市结构、品类结构和月度趋势放在同一张图里，帮助管理者先建立全局判断。</p>
+            <p id="view-desc">集中查看核心指标、时间趋势及区域、品类结构，支持从整体经营状态下钻到具体问题。</p>
             <div class="showcase-tabs" role="tablist" aria-label="看板页面选择">
-              <button class="tab active" type="button" role="tab" aria-selected="true" data-title="经营总览" data-desc="把经营规模、城市结构、品类结构和月度趋势放在同一张图里，帮助管理者先建立全局判断。" data-image="images/powerbi/01-经营总览.png"><span class="tab-index">01</span><span>经营总览</span></button>
-              <button class="tab" type="button" role="tab" aria-selected="false" data-title="会员运营" data-desc="从会员池、分层结构、风险金额和待召回名单四个角度，支持精细化会员运营。" data-image="images/powerbi/02-会员运营.png"><span class="tab-index">02</span><span>会员运营</span></button>
-              <button class="tab" type="button" role="tab" aria-selected="false" data-title="营销活动效果" data-desc="把核销率、实验/对照收入、券让利效率和预算执行率放到一个决策页面。" data-image="images/powerbi/03-营销活动效果.png"><span class="tab-index">03</span><span>营销活动效果</span></button>
-              <button class="tab" type="button" role="tab" aria-selected="false" data-title="优惠券策略与行动名单" data-desc="把高风险会员、潜在可挽回金额、行动建议和数据截止日期组织成执行视图。" data-image="images/powerbi/04-优惠券策略与行动名单.png"><span class="tab-index">04</span><span>优惠券策略与行动名单</span></button>
+              <button class="tab active" type="button" role="tab" aria-selected="true" data-title="经营总览" data-desc="集中查看核心指标、时间趋势及区域、品类结构，支持从整体经营状态下钻到具体问题。" data-image="images/powerbi/01-经营总览.png"><span class="tab-index">01</span><span>经营总览</span></button>
+              <button class="tab" type="button" role="tab" aria-selected="false" data-title="会员运营" data-desc="按会员价值、活跃度和风险特征查看分群，识别待跟进对象，并形成召回优先级与行动清单。" data-image="images/powerbi/02-会员运营.png"><span class="tab-index">02</span><span>会员运营</span></button>
+              <button class="tab" type="button" role="tab" aria-selected="false" data-title="营销活动效果" data-desc="结合核销、分组收入、成本与预算执行情况，对比活动表现，支持复盘与策略调整。" data-image="images/powerbi/03-营销活动效果.png"><span class="tab-index">03</span><span>营销活动效果</span></button>
+              <button class="tab" type="button" role="tab" aria-selected="false" data-title="优惠券策略与行动名单" data-desc="将对象分层、风险优先级和动作建议汇总为执行清单，支持业务分派、跟进与结果回收。" data-image="images/powerbi/04-优惠券策略与行动名单.png"><span class="tab-index">04</span><span>优惠券策略与行动名单</span></button>
             </div>
           </div>
           <div class="showcase-view"><img id="view-image" src="images/powerbi/01-经营总览.png" alt="经营总览页面截图，点击查看大图"><div class="view-caption"><strong id="view-caption">经营总览 · Power BI功能展示</strong><span>点击图片放大</span></div></div>
@@ -256,23 +257,28 @@
       </section>
 
       <section aria-labelledby="feishu-title">
-        <div class="section-heading"><h2 id="feishu-title">把结论送到业务手里</h2><p>日报不是另一个孤立报表，而是把指标、异常和下一步动作压缩成可直接阅读的业务消息。</p></div>
+        <div class="section-heading"><h2 id="feishu-title">自动生成日报与预警</h2><p>按固定口径汇总指标、异常与行动建议，将分析结果转为业务团队可直接使用的消息卡片。</p></div>
         <div class="feishu-grid">
           <figure class="feishu-card"><img src="images/feishu/01-经营日报-有预警.png" alt="飞书经营日报有预警截图"><figcaption><strong>有预警：提醒业务优先处理</strong>当指标触发规则时，消息带出异常事实与行动建议。</figcaption></figure>
-          <figure class="feishu-card"><img src="images/feishu/02-经营日报-无预警.png" alt="飞书经营日报无预警截图"><figcaption><strong>无预警：确认经营状态</strong>没有异常时仍保留核心经营指标，让团队知道系统已完成巡检。</figcaption></figure>
+          <figure class="feishu-card"><img src="images/feishu/02-经营日报-无预警.png" alt="飞书经营日报无预警截图"><figcaption><strong>无预警：确认经营状态</strong>按日汇总核心经营指标，保持例行跟踪与交付连续性。</figcaption></figure>
         </div>
       </section>
 
-      <section id="delivery">
-        <div class="section-heading"><h2>项目说明</h2></div>
-        <div class="split">
-          <article class="info-card"><h3>业务价值</h3><ul class="check-list"><li>把分散指标整合成经营判断，而不是只展示单个数字。</li><li>把会员风险直接转成召回名单和动作建议。</li><li>把活动结果拆成收入、核销、让利和预算，支持下一步决策。</li><li>把日报和预警推到业务沟通工具，缩短从发现到执行的距离。</li></ul></article>
-          <article class="info-card"><h3>数据与实现</h3><p class="source-note"><strong>数据来源：</strong>使用网络公开数据思路与虚拟平台场景合成，用于展示完整业务功能，不强调真实业务数字对齐。</p><p class="source-note" style="margin-top:14px"><strong>实现方式：</strong>PostgreSQL + dbt + Power BI + Python日报与飞书机器人，形成从数据整理、看板分析到运营触达的完整链路。</p></article>
+      <section id="project-intro">
+        <div class="section-heading">
+          <h2>项目介绍</h2>
+          <p>统一数据口径，将分析发现转化为可跟进的业务任务。</p>
         </div>
+        <div class="capabilities project-principles">
+          <article class="capability"><div class="capability-number">01 / 数据底座</div><h3>数据整合与指标治理</h3><p>基于PostgreSQL与dbt搭建数据处理链路，完成多源数据接入、清洗、分层建模和质量校验，统一核心指标口径，形成稳定、可追溯的数据基础。</p><span class="capability-tag">让数据可用、口径一致</span></article>
+          <article class="capability"><div class="capability-number">02 / 分析应用</div><h3>分析与决策支持</h3><p>使用Power BI组织核心指标、趋势、分群及活动对比，结合异常识别形成问题线索、优先级和行动清单，支持从数据观察到业务任务拆解。</p><span class="capability-tag">让发现转化为行动</span></article>
+          <article class="capability"><div class="capability-number">03 / 自动交付</div><h3>自动化交付与迁移复用</h3><p>用Python串联数据刷新、质量门禁、日报生成、预警及飞书消息分发；替换数据源、指标、规则和模板后，可适配电商、零售等业务，减少重复整理并提升交付一致性。</p><span class="capability-tag">减少重复整理、提高交付一致性</span></article>
+        </div>
+        <p class="source-note"><strong>交付内容：</strong>业务看板、日报模板、预警消息与行动清单，共用统一指标口径与业务规则，支持日常监控、问题跟进和复盘。</p>
       </section>
 
       <section id="transfer" aria-labelledby="transfer-title">
-        <div class="section-heading"><h2 id="transfer-title">可迁移性</h2><p>保留业务闭环，替换输入、规则和输出，就能迁移到新的经营场景。</p></div>
+        <div class="section-heading"><h2 id="transfer-title">可迁移性</h2><p>替换业务数据、指标、规则与模板，复用数据处理、分析与交付流程。</p></div>
         <div class="capabilities transfer-grid">
           <article class="capability transfer-card"><div class="capability-number">01 / 换数据源</div><h3>接入不同业务数据</h3><p>可从表格、关系型数据库、数据仓库或业务 API 接入交易、会员、商品、活动等数据。</p><div class="transfer-tags"><span>CSV / Excel</span><span>MySQL / PostgreSQL</span><span>API / 数仓</span></div></article>
           <article class="capability transfer-card"><div class="capability-number">02 / 换指标</div><h3>按业务目标重选指标</h3><p>可以增加、删除或重定义 KPI，把“收入与复购”换成留存、客单价、毛利、线索转化等指标。</p><div class="transfer-tags"><span>KPI 组合</span><span>口径调整</span><span>维度下钻</span></div></article>

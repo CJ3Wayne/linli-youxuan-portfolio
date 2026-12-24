@@ -1,0 +1,63 @@
+version: 2
+models:
+  - name: mr_dim_date
+    columns:
+      - name: date_day
+        tests: [unique, not_null]
+  - name: mr_dim_members
+    columns:
+      - name: member_id
+        tests: [unique, not_null]
+  - name: mr_dim_stores
+    columns:
+      - name: store_id
+        tests: [unique, not_null]
+  - name: mr_dim_products
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+  - name: mr_fct_transactions
+    columns:
+      - name: transaction_id
+        tests: [unique, not_null]
+      - name: member_id
+        tests:
+          - relationships:
+              arguments:
+                to: ref('mr_dim_members')
+                field: member_id
+  - name: mr_dim_member_segments
+    columns:
+      - name: member_id
+        tests: [unique, not_null]
+      - name: segment_name
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['高价值活跃', '高频潜力', '稳定成长', '沉默待召回', '未首购']
+  - name: mr_fct_recall_list
+    columns:
+      - name: member_id
+        tests: [unique, not_null]
+      - name: churn_risk_level
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['高风险', '中风险']
+  - name: mr_fct_campaign_experiment_results
+    description: >
+      营销活动实验结果，一行一个分组。活动观察窗口（start_date/end_date）取自
+      raw_ext.campaigns，不在 SQL 里硬编码；增量口径为ITT：实验组窗口实付减对照组
+      窗口实付，未按核销筛选，因此不受自选择偏差影响。
+    columns:
+      - name: member_count
+        description: 分组内的登记会员数；两组应当相等，否则ITT相减无意义。
+      - name: coupon_cost
+        description: >
+          本组券核销金额合计，即活动的真实成本。对照组恒为0（未发券）。
+          报表算ROI只能用这一列，不能用"窗口内全部折扣"——后者含常规5%折扣，
+          实测会把成本抬到券成本的三倍、把ROI从228%压成75%。
+      - name: incremental_revenue
+        description: 实验组窗口实付减对照组窗口实付，仅实验组行有值。
+      - name: net_incremental_revenue
+        description: 增量收入减去券成本（组间差），仅实验组行有值。

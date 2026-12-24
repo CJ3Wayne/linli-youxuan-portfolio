@@ -1,0 +1,54 @@
+{
+  "msg_type": "interactive",
+  "card": {
+    "config": {
+      "wide_screen_mode": true
+    },
+    "header": {
+      "title": {
+        "tag": "plain_text",
+        "content": "邻里优选经营日报"
+      },
+      "template": "grey"
+    },
+    "elements": [
+      {
+        "tag": "div",
+        "text": {
+          "tag": "lark_md",
+          "content": "**业务日期：2026-09-23**"
+        }
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "div",
+        "text": {
+          "tag": "lark_md",
+          "content": "**当日核心经营指标**\n交易数：14　实付GMV：¥2,026.92（环比 -25.7%）\n活跃会员：14　待召回会员：304\n本月至当日：542笔　¥123,081.62\n活动核销率：29.00%　实付差：¥1,590.70\n活动券让利：¥696.00　每 1 元券让利对应实付差：2.29倍"
+        }
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "div",
+        "text": {
+          "tag": "lark_md",
+          "content": "**数据健康**\n质量门禁已于 2026-09-23 运行：5/5 项不变量通过。\nPower BI 模型未刷新（正式 PBIP 未匹配到唯一 Desktop 实例（匹配数=0；路径=outputs\\powerbi\\邻里优选经营看板.pbip）），看板仍停留在 2026-09-20T19:39:13+08:00 的缓存。"
+        }
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "div",
+        "text": {
+          "tag": "lark_md",
+          "content": "**异常与行动建议**\n• 当前未触发经营告警，按召回名单优先级推进会员触达。"
+        }
+      }
+    ]
+  }
+}

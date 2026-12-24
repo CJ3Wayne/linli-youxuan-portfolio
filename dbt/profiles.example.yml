@@ -1,0 +1,20 @@
+# Credentials resolve from the environment, not from this file: run
+# `. scripts/load_env.ps1` (PowerShell) or export the variables yourself first.
+# Caveat measured on dbt 1.11.15: a missing env_var here does NOT raise -- dbt
+# renders an empty password and the run dies later with an authentication error.
+# load_env.ps1 therefore checks POSTGRES_PASSWORD up front and fails loudly.
+# Host default is 127.0.0.1, not localhost: measured 2026-09-19, this Docker
+# Desktop publishes 5432 on IPv4 only, and dbt resolving localhost to ::1 hangs
+# until the connection times out.
+member_retail:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: "{{ env_var('POSTGRES_HOST', '127.0.0.1') }}"
+      port: "{{ env_var('BUSINESS_DB_PORT', '5432') | int }}"
+      user: "{{ env_var('POSTGRES_USER', 'postgres') }}"
+      password: "{{ env_var('POSTGRES_PASSWORD') }}"
+      dbname: "{{ env_var('POSTGRES_DB', 'datapipeline') }}"
+      schema: analytics
+      threads: 4

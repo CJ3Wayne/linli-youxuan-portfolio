@@ -1,0 +1,16 @@
+version: 2
+sources:
+  - name: member_retail
+    schema: raw_ext
+    tables:
+      - name: members
+      - name: stores
+      - name: products
+      - name: transactions
+      - name: transaction_items
+      - name: campaigns
+      - name: campaign_members
+      - name: coupons
+      - name: coupon_redemptions
+      - name: promotion_exposures
+      - name: recall_actions

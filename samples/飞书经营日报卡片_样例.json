@@ -2,21 +2,152 @@
   "msg_type": "interactive",
   "card": {
     "config": {
-      "wide_screen_mode": true
+      "wide_screen_mode": true,
+      "enable_forward": true
     },
     "header": {
+      "template": "red",
       "title": {
         "tag": "plain_text",
-        "content": "邻里优选经营日报"
+        "content": "经营数据分析与自动化运营工作流"
       },
-      "template": "grey"
+      "subtitle": {
+        "tag": "plain_text",
+        "content": "每日自动经营日报 · 触发业绩下滑预警"
+      },
+      "text_tag_list": [
+        {
+          "tag": "text_tag",
+          "text": {
+            "tag": "plain_text",
+            "content": "经营预警"
+          },
+          "color": "carmine"
+        }
+      ]
     },
     "elements": [
       {
         "tag": "div",
         "text": {
           "tag": "lark_md",
-          "content": "**业务日期：2026-09-23**"
+          "content": "**当日核心经营表现**　<font color='grey'>业务日期：2026-09-20 ｜ 本月累计：497 笔 · ¥115,947.29</font>"
+        }
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "background_style": "grey",
+        "horizontal_spacing": "small",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_align": "top",
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "<font color='grey'>当日实付GMV</font>\n**¥1,775.85**\n<font color='red'>环比 -79.4%</font>"
+                }
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_align": "top",
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "<font color='grey'>交易笔数 / 活跃</font>\n**16 笔 / 16 人**\n<font color='grey'>跨月复购率 60.0%</font>"
+                }
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_align": "top",
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "<font color='grey'>待召回会员池</font>\n**293 人**\n<font color='grey'>高风险优先 24 人</font>"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "column_set",
+        "flex_mode": "bisect",
+        "background_style": "grey",
+        "horizontal_spacing": "small",
+        "columns": [
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_align": "top",
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "<font color='grey'>活动券核销率</font>\n**29.00%**\n<font color='grey'>实验组 87 / 300 人</font>"
+                }
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_align": "top",
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "<font color='grey'>实验组实付差</font>\n**+¥1,590.70**\n<font color='green'>相对对照组 +2.6%</font>"
+                }
+              }
+            ]
+          },
+          {
+            "tag": "column",
+            "width": "weighted",
+            "weight": 1,
+            "vertical_align": "top",
+            "elements": [
+              {
+                "tag": "div",
+                "text": {
+                  "tag": "lark_md",
+                  "content": "<font color='grey'>每元让利对应实付差</font>\n**2.29 倍**\n<font color='grey'>券让利 ¥696.00</font>"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "hr"
+      },
+      {
+        "tag": "div",
+        "text": {
+          "tag": "lark_md",
+          "content": "**数据体检与看板同步**\n<font color='green'>●</font> 前置质量体检（2026-09-20）：**5/5 项校验通过**\n<font color='orange'>●</font> Power BI 看板刷新：**暂未刷新**（当前停留 2026-09-20 19:39 缓存）"
         }
       },
       {
@@ -26,28 +157,20 @@
         "tag": "div",
         "text": {
           "tag": "lark_md",
-          "content": "**当日核心经营指标**\n交易数：14　实付GMV：¥2,026.92（环比 -25.7%）\n活跃会员：14　待召回会员：304\n本月至当日：542笔　¥123,081.62\n活动核销率：29.00%　实付差：¥1,590.70\n活动券让利：¥696.00　每 1 元券让利对应实付差：2.29倍"
+          "content": "**异常事实与优先行动建议**\n1. <font color='red'>**单日实付GMV显著下滑**</font>：实际值 **¥1,775.85**，低于上一交易日 70% 警戒线（¥6,023.04）。\n2. **排查重点**：优先核对当日交易量、门店核销与客单价波动，确认是否受短期排期或断货影响。\n3. **触达动作**：按待召回池优先级，先安排 **24 名高风险沉默会员** 进行「满减券 + 电话回访」。"
         }
       },
       {
         "tag": "hr"
       },
       {
-        "tag": "div",
-        "text": {
-          "tag": "lark_md",
-          "content": "**数据健康**\n质量门禁已于 2026-09-23 运行：5/5 项不变量通过。\nPower BI 模型未刷新（正式 PBIP 未匹配到唯一 Desktop 实例（匹配数=0；路径=outputs\\powerbi\\邻里优选经营看板.pbip）），看板仍停留在 2026-09-20T19:39:13+08:00 的缓存。"
-        }
-      },
-      {
-        "tag": "hr"
-      },
-      {
-        "tag": "div",
-        "text": {
-          "tag": "lark_md",
-          "content": "**异常与行动建议**\n• 当前未触发经营告警，按召回名单优先级推进会员触达。"
-        }
+        "tag": "note",
+        "elements": [
+          {
+            "tag": "plain_text",
+            "content": "口径说明：实付差与券让利分列核算不重复扣减 ｜ 业务数据为社区零售模拟场景，用于演示自动化巡检工作流"
+          }
+        ]
       }
     ]
   }

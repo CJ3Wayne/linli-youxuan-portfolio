@@ -1,24 +1,23 @@
-# 经营数据分析与自动化运营工作流（邻里优选模拟验证场景）
+# 经营数据分析与自动化运营工作流
 
-> **在线互动能力控制台**：[https://linli-youxuan-portfolio.pages.dev/](https://linli-youxuan-portfolio.pages.dev/)  
-> **数据边界声明**：本项目全部业务数据均由固定种子合成脚本生成，旨在完整展示**数据仓库分层建模、阻断式质量门禁、多维交互分析、配对实验评估与飞书自动化触达**的端到端工程与业务能力，不代表真实企业业绩。
+> **在线互动展示页**：[https://linli-youxuan-portfolio.pages.dev/](https://linli-youxuan-portfolio.pages.dev/)  
+> **数据边界声明**：本项目全部业务数据均由固定种子合成脚本生成（社区零售模拟场景），旨在完整展示**数据整理与口径统一、阻断式质量体检、Power BI 多页业务看板、多维交互分析、配对活动评估与飞书自动化日报**的端到端工作流与业务功能，不代表真实企业业绩。
 
 ---
 
-## 一、在线展示页核心互动能力
+## 一、在线展示页核心内容
 
-打开 [展示网页](https://linli-youxuan-portfolio.pages.dev/)（同时支持下载本仓库后离线双击 `index.html` 直接运行，零外部依赖，支持暗/亮双主题切换）：
+打开 [展示网页](https://linli-youxuan-portfolio.pages.dev/)（同时支持下载本仓库后离线双击 `index.html` 直接运行，零外部依赖）：
 
-1. **全链路自动化管道模拟器**：一键演练「正常日全链路跑批」「会计金额不平硬阻断（熔断下游）」「Power BI 未刷新降级提示（灰卡防假绿）」，实时滚动终端日志并支持点击 7 个节点查看规则。
-2. **多维交互式 BI 看板沙盒 ＋ Power BI 实机对照**：
-   - **经营总览**：6 城 × 4 品类多维联动筛选，KPI、月度双轴环比图、城市单色系渐变排名图与品类细环图即时重算。
-   - **会员 RFM 动态召回引擎**：拖动「沉默判定天数」与「近90天实付门槛」滑块实时重算 600 名会员分层与优先级，支持搜索过滤并**一键导出 UTF-8 BOM 中文 CSV 召回名单**。
-   - **A/B 配对实验与券策略推演**：调节单券面额、核销率与复购带动率，自动验证“实付已扣券、不重复扣让利”的会计口径并实时输出运营策略诊断。
-   - **召回执行闭环实验室**：交互式测试中文回执 CSV 整批原子校验、外键拦截与 `action_id` 幂等回填。
-   - **Power BI 实机成品墙**：一键切换审阅 4 页 Power BI Desktop 实机高清交付截图。
-3. **飞书经营日报与三态告警演练舱**：自由注入 4 类经营异常、模型刷新态与门禁心跳态，实时渲染红/灰/绿三态飞书交互卡片并同步生成真实 Webhook JSON 载荷。
-4. **dbt 数据血缘图谱与核心源码透视**：点击节点高亮上下游依赖关系，直接在线审阅核心 SQL 与 Python 源码。
-5. **跨行业工作流迁移蓝图**：一键切换社区零售、综合电商、B2B SaaS、教育与本地生活 4 套行业适配方案。
+- **首屏主舞台 · Power BI 5 页 2× 超清实机成果**：1360px 满幅呈现 5 页浅色现代商务风格 Power BI Desktop 实机看板（经营总览、会员运营、营销活动效果、优惠券策略与行动名单、商品与门店深度分析），支持「单页精讲（含业务问题／设计看点／决策动作 3 栏解读）」「五页全景」与全屏 4K 放大查看。
+- **一、自动化数据分析工作流**：支持一键切换「日常巡检全流程」「账实不符拦截」「业绩下滑预警」3 种业务情景，清晰呈现 6 步处理轨道、核查记录表及各环节痛点与产出。
+- **二、在线交互分析演示**：
+  - **经营总览拆解**：6 城 × 4 品类交叉筛选，指标卡、月度双轴环比图、城市排名条与品类占比堆叠条即时联动重算。
+  - **会员分层与动态召回**：拖动「沉默判定天数」与「高风险近90天消费门槛」实时重算 600 名模拟会员分层，支持风险筛选、搜索与**一键导出 UTF-8 BOM 中文 Excel 召回名单 CSV**。
+  - **营销活动效果评估**：调节单券面额、核销率与复购带动率，实时对比 300 对实验组与对照组实付表现、预算进度并自动输出扩量／止损建议。
+  - **触达跟进与复盘校验**：展示召回转化漏斗与一线回执填报三情景整批校验拦截演示。
+- **三、飞书自动经营日报与异常预警**：清爽双列交互布局，左侧自由勾选异常与看板刷新条件，右侧实时演示红／灰／绿三态飞书交互日报卡片（含 2×3 灰底 KPI 宫格与防假绿校验机制）。
+- **四、核心指标口径说明与跨行业复用**：5 组常见分析误区与严谨口径对照表，以及社区零售、综合电商、SaaS 订阅、教育与本地生活 4 套行业复用矩阵。
 
 ---
 
@@ -33,7 +32,7 @@ flowchart LR
   E -- "任一不变量失败 (exit 1)" --> X["熔断拦截<br/>不出日报与召回名单"]
   E -- "5/5 全部通过" --> F["dbt 业务断言测试<br/>30项测试"]
   F --> G["Power BI 模型刷新<br/>Tabular Editor + TMSL"]
-  G --> H["业务交付产物<br/>4页看板 · 召回CSV · 飞书三态卡片"]
+  G --> H["业务交付产物<br/>5页看板 · 召回CSV · 飞书三态卡片"]
   H --> I["一线运营回填<br/>幂等回执 → 7/30天观察复盘"]
 ```
 
@@ -47,7 +46,7 @@ flowchart LR
 | **阻断式质量门禁** | `run_member_retail_data_quality.py` 强制校验 5 项会计与唯一性不变量，不通过直接退出非零并更新状态机为 `blocked` | 防止脏数据进入经营日报与运营触达名单 |
 | **防假阴性机制** | 每日必落一行 `PIPELINE_HEARTBEAT` 心跳；Power BI 未运行时记录 `refresh_state=skipped`，飞书卡片自动标灰 | 避免“门禁没跑”或“看板停在旧缓存”被误读为“今天一切绿色健康” |
 | **执行反馈闭环** | `import_member_retail_recall_feedback.py` 整批原子校验日期与外键，以 `action_id` 幂等更新，下游自动统计联系后 7/30 天转化 | 打通“看数 → 导出名单 → 一线触达 → 回填复盘”最后一公里 |
-| **安全与可复现** | 固定随机种子 `20260914` 可逐笔复算；数据库口令走 `.env`，飞书 Webhook 仅读当次进程环境变量 | 零密钥入库，避免误向生产群自动发消息 |
+| **自动化上线与安全** | 固定随机种子 `20260914` 可逐笔复算；GitHub Actions 自动部署至 Cloudflare Pages；数据库口令走 `.env`，飞书 Webhook 仅读进程环境变量 | 零密钥入库，推送 `main` 即自动更新线上展示页 |
 
 ---
 
@@ -55,10 +54,11 @@ flowchart LR
 
 ```text
 linli-youxuan-portfolio/
-├── index.html                                  # 互动能力控制台单文件展示页（Cloudflare Pages 入口）
+├── index.html                                  # 经营数据分析与自动化运营工作流单文件展示页
+├── .github/workflows/deploy-cloudflare-pages.yml # 自动构建并部署至 Cloudflare Pages
 ├── images/
-│   ├── powerbi/                                # 4页 Power BI Desktop 实机高清截图
-│   └── feishu/                                 # 飞书经营日报有预警 / 无预警实机推送截图
+│   ├── powerbi/                                # 5页 Power BI Desktop 2× 超清实机原图
+│   └── feishu/                                 # 新版飞书经营日报红/绿双态实机推送存档图
 ├── dbt/
 │   ├── dbt_project.yml                         # dbt 工程配置与业务参数变量（沉默天数/高价值门槛）
 │   ├── profiles.example.yml                    # 脱敏 dbt 连接配置模板（环境变量注入）
@@ -67,23 +67,10 @@ linli-youxuan-portfolio/
 │   │   ├── staging/                            # 10 个清洗层视图 SQL
 │   │   └── marts/                              # 13 个维度/事实/实验/召回建模表 SQL + schema.yml
 │   └── tests/                                  # 13 个自定义业务断言 SQL
-├── scripts/
-│   ├── sql/                                    # 5 个 PostgreSQL 建表与告警规则 SQL
-│   ├── db_connection.py                        # 统一数据库连接串解析模块
-│   ├── generate_member_retail_data.py          # 固定种子合成数据生成器（bootstrap / daily）
-│   ├── run_member_retail_data_quality.py       # 5 项阻断门禁 + 4 项经营告警 + 心跳落库
-│   ├── member_retail_alerts.py                 # 告警业务中文口径格式化
-│   ├── member_retail_daily_report.py           # 日报生成 + 飞书红/灰/绿三态卡片构造与显式推送
-│   ├── member_retail_run_state.py              # 流水线状态机与交付准入校验
-│   ├── evaluate_member_retail_experiment.py    # 会员级 300 对配对实验完整性自测
-│   ├── export_member_retail_recall_list.py     # 待召回行动名单导出（UTF-8 BOM CSV）
-│   ├── import_member_retail_recall_feedback.py # 召回回执整批校验与幂等事务导入
-│   ├── refresh_powerbi.py / .ps1 / .csx        # Power BI Desktop 模型检测与 TMSL 刷新脚本
-│   ├── run_member_retail_pipeline.ps1          # 每日 09:00 端到端串联编排脚本
-│   └── register_daily_task.ps1                 # Windows 计划任务注册脚本
+├── scripts/                                    # 数据生成、门禁、日报、名单导出、回执校验与刷新脚本
 ├── tests/                                      # Python 自动化单元测试套件（6 个核心测试模块）
 ├── docs/                                       # 数据字典、看板视觉契约、飞书推送规范与业务解读
-├── samples/                                    # 脱敏样例产物（日报 Markdown / 飞书卡片 JSON / 召回名单样例）
+├── samples/                                    # 脱敏样例产物（日报 Markdown / 新版飞书卡片 JSON / 召回名单样例）
 ├── .env.example                                # 环境变量配置模板（无真实口令）
 └── requirements.txt                            # Python 与 dbt 依赖清单
 ```
